@@ -1,4 +1,3 @@
-# Python-Capstone-Project
 📝 Smart To-Do List Manager
 
 A Python-based console application designed to help users manage their daily tasks efficiently. This project provides an easy way to create, update, delete, search, and track tasks with permanent data storage using JSON.
